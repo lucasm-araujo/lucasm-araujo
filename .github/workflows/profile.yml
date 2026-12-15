@@ -1,0 +1,108 @@
+name: Atualizar painel do perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gerar Snake nos dois temas
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: lucasm-araujo
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=%230369a1
+            dist/snake-dark.svg?palette=github-dark&color_snake=%2338bdf8
+
+      - name: Gerar estatisticas publicas em SVG
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from collections import Counter
+          from datetime import datetime, timezone
+          from html import escape
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          user = "lucasm-araujo"
+          def api(path):
+              req = Request("https://api.github.com" + path, headers={
+                  "Accept": "application/vnd.github+json",
+                  "User-Agent": "lucasm-araujo-profile"
+              })
+              with urlopen(req, timeout=30) as response:
+                  return json.load(response)
+
+          profile = api("/users/" + user)
+          repos = []
+          page = 1
+          while True:
+              batch = api(f"/users/{user}/repos?type=owner&per_page=100&page={page}")
+              repos.extend(batch)
+              if len(batch) < 100:
+                  break
+              page += 1
+          repos = [r for r in repos if not r["private"] and not r["fork"]]
+          languages = Counter(r["language"] for r in repos if r["language"])
+          top = languages.most_common(5)
+          date = datetime.now(timezone.utc).strftime("%d/%m/%Y")
+          Path("dist").mkdir(exist_ok=True)
+
+          for theme, bg, border, fg, muted, accent in [
+              ("light", "#f6f8fa", "#d0d7de", "#24292f", "#57606a", "#0369a1"),
+              ("dark", "#0d1117", "#30363d", "#e6edf3", "#8b949e", "#38bdf8")
+          ]:
+              elements = [f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="245" viewBox="0 0 760 245" role="img" aria-label="Estatísticas públicas do GitHub">',
+                          f'<rect x="1" y="1" width="758" height="243" rx="12" fill="{bg}" stroke="{border}"/>']
+              def text(x, y, value, color=fg, size=14):
+                  elements.append(f'<text x="{x}" y="{y}" fill="{color}" font-family="monospace" font-size="{size}">{escape(str(value))}</text>')
+              text(24, 30, "$ github --stats", accent, 19)
+              metrics = [("Repositórios públicos", profile["public_repos"]),
+                         ("Estrelas em projetos próprios", sum(r["stargazers_count"] for r in repos)),
+                         ("Seguidores", profile["followers"])]
+              for i, (label, value) in enumerate(metrics):
+                  y = 68 + i * 42
+                  text(24, y, label, muted, 12)
+                  text(24, y + 20, value, fg, 20)
+              text(390, 30, "Linguagens por repositório", accent, 15)
+              for i, (lang, count) in enumerate(top):
+                  y = 63 + i * 30
+                  text(390, y, lang, fg, 12)
+                  width = 175 * count / max(languages.values())
+                  elements.append(f'<rect x="515" y="{y-10}" width="{width:.1f}" height="10" rx="4" fill="{accent}"/>')
+                  text(705, y, count, muted, 12)
+              text(24, 226, "Dados públicos • atualização UTC: " + date, muted, 11)
+              elements.append("</svg>")
+              Path(f"dist/stats-{theme}.svg").write_text("\n".join(elements), encoding="utf-8")
+          PY
+
+      - name: Publicar imagens na branch output
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          git -C dist init -b output
+          git -C dist config user.name 'github-actions[bot]'
+          git -C dist config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C dist add .
+          git -C dist commit -m 'Atualiza imagens do perfil'
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -C dist -c "http.extraheader=AUTHORIZATION: basic $auth" push --force "https://github.com/$REPOSITORY.git" HEAD:refs/heads/output
