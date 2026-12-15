@@ -2,7 +2,7 @@
 <h1 align="center">Lucas Eduardo Mendes de Araújo</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1800&color=168AC2&center=true&vCenter=true&width=650&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+IFSULDEMINAS;Backend+%2F+Vis%C3%A3o+Computacional+%2F+IoT;Monitoria+de+Algoritmos+e+Estruturas+de+Dados+II" alt="Apresentação animada"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1800&color=168AC2&center=true&vCenter=true&width=650&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+IFSULDEMINAS;Backend+%2F+Vis%C3%A3o+Computacional+%2F+IoT" alt="Apresentação animada"/>
 </p>
 
 <p align="center">
