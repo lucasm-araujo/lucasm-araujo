@@ -79,25 +79,71 @@ interesses:
 ![ESP32](https://img.shields.io/badge/ESP32-C62828?style=for-the-badge&logo=espressif&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-6F42C1?style=for-the-badge)
 
-## 	🎮 Project Select
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [GestãoIoT](https://github.com/lucasm-araujo/GestaoIoT-LP2) | API REST para gestão de equipamentos eletrônicos | Java, Spring Boot, MySQL |
-| [CaseFiles](https://github.com/lucasm-araujo/casefiles-database) | Banco de dados de investigações criminais fictícias | SQL, MySQL |
-| [Clipping Muzambinho](https://github.com/lucasm-araujo/clipping_muzambinho) | Coleta e monitoramento automatizado de notícias | Python, SQLite, HTML |
-| [Projetos IoT](https://github.com/lucasm-araujo/projetos-iot-esp) | Experimentos com sensores e sistemas embarcados | ESP, C/C++ |
+## 🎮 Project Select
 
-<details>
-  <summary>🔒 Sistema de Gestão da Pecuária — Campus Inteligente</summary>
+<p align="center">
+  <code>SELECT A PROJECT TO EXPLORE</code>
+</p>
 
-  <br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 GestãoIoT</h3>
+      <p>API REST para gerenciamento de equipamentos e componentes eletrônicos.</p>
+      <img src="https://skillicons.dev/icons?i=java,spring,mysql"/>
+      <br><br>
+      <a href="https://github.com/lucasm-araujo/GestaoIoT-LP2">
+        <img src="https://img.shields.io/badge/Repositório-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔎 CaseFiles</h3>
+      <p>Banco de dados relacional para gerenciamento de investigações criminais fictícias.</p>
+      <img src="https://skillicons.dev/icons?i=mysql"/>
+      <br><br>
+      <a href="https://github.com/lucasm-araujo/casefiles-database">
+        <img src="https://img.shields.io/badge/Repositório-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📡 Clipping Muzambinho</h3>
+      <p>Automação da coleta, organização e visualização de notícias institucionais.</p>
+      <img src="https://skillicons.dev/icons?i=python,sqlite,html,js"/>
+      <br><br>
+      <a href="https://github.com/lucasm-araujo/clipping_muzambinho">
+        <img src="https://img.shields.io/badge/Repositório-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 IoT Lab</h3>
+      <p>Experimentos com sensores, microcontroladores, automação e sistemas embarcados.</p>
+      <img src="https://skillicons.dev/icons?i=c,cpp,arduino"/>
+      <br><br>
+      <a href="https://github.com/lucasm-araujo/projetos-iot-esp">
+        <img src="https://img.shields.io/badge/Repositório-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
-  Desenvolvimento de software aplicado à gestão da pecuária no contexto das atividades de iniciação científica do IFSULDEMINAS.
+### 🏛️ Projetos institucionais
 
-  O sistema foi utilizado institucionalmente e seu código-fonte permanece em um repositório privado por questões de segurança e confidencialidade.
+<table>
+  <tr>
+    <td valign="top">
+      <h3>🐄 Sistema de Gestão da Pecuária</h3>
+      <p><strong>Programa Institucional Campus Inteligente — IFSULDEMINAS</strong></p>
+      <p>Desenvolvimento de software aplicado à gestão da pecuária, no contexto de pesquisa e desenvolvimento tecnológico.</p>
+      <img src="https://img.shields.io/badge/Projeto-Institucional-168AC2?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Código-Privado-555555?style=flat-square&logo=github"/>
+      <p><sub>Código-fonte restrito por questões de segurança institucional.</sub></p>
+    </td>
+  </tr>
+</table>
 
-</details>
 
 
 ## 🔬 Pesquisa e desenvolvimento
