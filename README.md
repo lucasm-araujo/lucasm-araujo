@@ -2,8 +2,9 @@
 <h1 align="center">Lucas Eduardo Mendes de Araújo</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1800&color=168AC2&center=true&vCenter=true&width=650&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+IFSULDEMINAS;Backend+%2F+Vis%C3%A3o+Computacional+%2F+IoT" alt="Apresentação animada"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1500&color=168AC2&center=true&vCenter=true&width=650&lines=Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+IFSULDEMINAS;Engenharia+de+Software;Banco+de+Dados;Intelig%C3%AAncia+Artificial;Sistemas+de+Computa%C3%A7%C3%A3o" alt="Áreas de atuação"/>
 </p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasm-araujo19">
@@ -29,18 +30,18 @@ formacao:
 
 instituicao: IFSULDEMINAS — Campus Muzambinho
 
-atuacao:
-  - Estagiário na ASCOM
-  - Monitor voluntário de AED II
-  - Integrante da InTech Jr. | Vendas
-  - Integrante do Centro Acadêmico
+areas_de_atuacao:
+  - Engenharia de Software
+  - Banco de Dados
+  - Inteligência Artificial
+  - Sistemas de Computação
 
-areas:
-  - Desenvolvimento de software
-  - Backend
+interesses:
+  - Desenvolvimento Backend
+  - Internet das Coisas (IoT)
+  - Visão Computacional
+  - Robótica e Sistemas Embarcados
   - Automação
-  - Internet das Coisas
-  - Visão computacional
 ```
 
 ## 🕹️ Inventário de tecnologias
@@ -122,17 +123,6 @@ areas:
   Trabalho apresentado na modalidade oral na JOSIF 2026.
 
 </details>
-
-## 🏆 Achievements
-
-| Ano | Conquista |
-|---|---|
-| 2023–2024 | Bolsista de iniciação científica PIBIC-EM |
-| 2024 | Formação técnica em Informática |
-| 2025–2026 | Iniciação científica e desenvolvimento de software |
-| 2026 | Menção honrosa na primeira fase brasileira do ICPC |
-| 2026 | Apresentação de dois trabalhos científicos na JOSIF |
-| 2026 | Monitoria voluntária de Algoritmos e Estruturas de Dados II |
 
 ## 📊 GitHub Stats
 
