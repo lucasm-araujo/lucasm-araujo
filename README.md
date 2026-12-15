@@ -18,7 +18,7 @@
   </a>
 </p>
 
-## 💻 > whoami
+## 	💻 $ whoami
 
 ```yaml
 nome: Lucas Eduardo Mendes de Araújo
@@ -73,7 +73,7 @@ interesses:
 ![ESP32](https://img.shields.io/badge/ESP32-C62828?style=for-the-badge&logo=espressif&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-6F42C1?style=for-the-badge)
 
-## 🎮 Projetos / Select
+## 	🎮 Project Select
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
