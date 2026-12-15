@@ -33,7 +33,7 @@ instituicao: IFSULDEMINAS — Campus Muzambinho
 experiencia:
   - Desenvolvedor de Software — Campus Inteligente
   - Pesquisador de Iniciação Científica — PIBIC e PIBIC-EM
-  - Estágiario Asessoria de Comunicação (ASCOM) no IFSULDEMINAS
+  - Estágiario na Asessoria de Comunicação (ASCOM) 
   - Membro da IntechJR e Centro Acadêmico Alan Turing
 
 
