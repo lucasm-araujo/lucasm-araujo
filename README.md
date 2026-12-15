@@ -24,7 +24,7 @@ nome: Lucas Eduardo Mendes de Araújo
 local: Muzambinho, Minas Gerais, Brasil
 
 formacao:
-  - Bacharelado em Ciência da Computação
+  - Bacharelado em Ciência da Computação (5/8)
   - Técnico em Informática (2022–2024)
 
 instituicao: IFSULDEMINAS — Campus Muzambinho
