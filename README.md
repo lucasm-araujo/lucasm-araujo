@@ -99,6 +99,7 @@ interesses:
 
 </details>
 
+
 ## 🔬 Pesquisa e desenvolvimento
 
 <details>
@@ -129,6 +130,7 @@ interesses:
   Trabalho apresentado na modalidade oral na JOSIF 2026.
 
 </details>
+
 
 ## 📊 GitHub Stats
 
