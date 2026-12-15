@@ -36,7 +36,6 @@ experiencia:
   - Estágiario na Asessoria de Comunicação (ASCOM) 
   - Membro da IntechJR e Centro Acadêmico Alan Turing
 
-
 areas_de_atuacao:
   - Engenharia de Software
   - Banco de Dados
