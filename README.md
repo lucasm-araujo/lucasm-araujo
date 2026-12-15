@@ -31,7 +31,7 @@ formacao:
 instituicao: IFSULDEMINAS — Campus Muzambinho
 
 experiencia:
-  - Desenvolvedor de Software — Campus Inteligente
+  - Desenvolvedor de Software — Programa Institucional Campus Inteligente (PCI) 
   - Pesquisador de Iniciação Científica — PIBIC e PIBIC-EM
   - Estágiario na Asessoria de Comunicação (ASCOM) 
   - Membro da IntechJR e Centro Acadêmico Alan Turing
