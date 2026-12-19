@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="245" viewBox="0 0 760 245" role="img" aria-label="Estatísticas públicas do GitHub">
+<rect x="1" y="1" width="758" height="243" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="24" y="30" fill="#0369a1" font-family="monospace" font-size="19">$ github --stats</text>
+<text x="24" y="68" fill="#57606a" font-family="monospace" font-size="12">Repositórios públicos</text>
+<text x="24" y="88" fill="#24292f" font-family="monospace" font-size="20">8</text>
+<text x="24" y="110" fill="#57606a" font-family="monospace" font-size="12">Estrelas em projetos próprios</text>
+<text x="24" y="130" fill="#24292f" font-family="monospace" font-size="20">0</text>
+<text x="24" y="152" fill="#57606a" font-family="monospace" font-size="12">Seguidores</text>
+<text x="24" y="172" fill="#24292f" font-family="monospace" font-size="20">11</text>
+<text x="390" y="30" fill="#0369a1" font-family="monospace" font-size="15">Linguagens por repositório</text>
+<text x="390" y="63" fill="#24292f" font-family="monospace" font-size="12">Python</text>
+<rect x="515" y="53" width="175.0" height="10" rx="4" fill="#0369a1"/>
+<text x="705" y="63" fill="#57606a" font-family="monospace" font-size="12">3</text>
+<text x="390" y="93" fill="#24292f" font-family="monospace" font-size="12">HTML</text>
+<rect x="515" y="83" width="116.7" height="10" rx="4" fill="#0369a1"/>
+<text x="705" y="93" fill="#57606a" font-family="monospace" font-size="12">2</text>
+<text x="390" y="123" fill="#24292f" font-family="monospace" font-size="12">Java</text>
+<rect x="515" y="113" width="58.3" height="10" rx="4" fill="#0369a1"/>
+<text x="705" y="123" fill="#57606a" font-family="monospace" font-size="12">1</text>
+<text x="24" y="226" fill="#57606a" font-family="monospace" font-size="11">Dados públicos • atualização UTC: 19/12/2026</text>
+</svg>
