@@ -222,39 +222,6 @@ interesses:
 </details>
 
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/lucasm-araujo/lucasm-araujo/output/stats-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/lucasm-araujo/lucasm-araujo/output/stats-light.svg">
-    <img
-      alt="Estatísticas públicas do GitHub"
-      src="https://raw.githubusercontent.com/lucasm-araujo/lucasm-araujo/output/stats-light.svg"
-      width="100%">
-  </picture>
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com?user=lucasm-araujo&theme=github-dark-blue&hide_border=true&locale=pt_BR">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://streak-stats.demolab.com?user=lucasm-araujo&theme=default&hide_border=true&locale=pt_BR">
-    <img
-      src="https://streak-stats.demolab.com?user=lucasm-araujo&theme=default&hide_border=true&locale=pt_BR"
-      alt="GitHub Streak"/>
-  </picture>
-</p>
-
 ## 🐍 Contribution Arcade
 
 <p align="center">
