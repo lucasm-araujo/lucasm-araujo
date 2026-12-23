@@ -20,7 +20,7 @@
 
 ---
 
-## 💻 $ whoami
+## 💻 Sobre mim
 
 ```yaml
 nome: Lucas Eduardo Mendes de Araújo
