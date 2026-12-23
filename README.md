@@ -7,35 +7,45 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasm-araujo19">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://lattes.cnpq.br/0047054822797113">
-    <img src="https://img.shields.io/badge/Lattes-Pesquisa-0369A1?style=for-the-badge"/>
+    <img src="https://img.shields.io/badge/Currículo_Lattes-0369A1?style=for-the-badge"/>
   </a>
   <a href="mailto:lucasm.araujo19@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
+
+<p align="center">
+  <a href="#-sobre-mim">Sobre mim</a> •
+  <a href="#-inventário-de-tecnologias">Tecnologias</a> •
+  <a href="#-project-select">Projetos</a> •
+  <a href="#-pesquisa-e-desenvolvimento">Pesquisa</a>
+</p>
+
+---
 
 ## 💻 Sobre mim
 
 ```yaml
 nome: Lucas Eduardo Mendes de Araújo
 local: Muzambinho, Minas Gerais, Brasil
+instituicao: IFSULDEMINAS — Campus Muzambinho
 
 formacao:
   - Bacharelado em Ciência da Computação (5/8)
   - Técnico em Informática (2022–2024)
 
-instituicao: IFSULDEMINAS — Campus Muzambinho
-
-experiencia:
-  - Desenvolvedor de Software — Programa Institucional Campus Inteligente (PCI)
-  - Pesquisador de Iniciação Científica — PIBIC e PIBIC-EM
+atuacao_atual:
   - Estagiário na Assessoria de Comunicação (ASCOM)
   - Monitor voluntário de Algoritmos e Estruturas de Dados II
   - Membro da InTech Jr.
   - Membro do Centro Acadêmico Alan Turing
+
+experiencias_anteriores:
+  - Desenvolvedor de Software — Campus Inteligente
+  - Iniciação Científica — PIBIC e PIBIC-EM
 
 areas_de_atuacao:
   - Engenharia de Software
@@ -53,170 +63,155 @@ interesses:
 
 ## 🕹️ Inventário de tecnologias
 
-### Linguagens de programação
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,c,cpp,js,php,spring,django,react,html,css,mysql,postgres,sqlite,git,github,vscode,eclipse,arduino&perline=10&theme=dark">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,php,spring,django,react,html,css,mysql,postgres,sqlite,git,github,vscode,eclipse,arduino&perline=10&theme=light" alt="Tecnologias e ferramentas"/>
+</picture>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,php&theme=dark"/>
-</p>
-
-### Frameworks e desenvolvimento
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,django,react,html,css&theme=dark"/>
-</p>
-
-### Bancos de dados
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark"/>
-</p>
-
-### Ferramentas e sistemas embarcados
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,arduino&theme=dark"/>
-</p>
+<br><br>
 
 ![ESP32](https://img.shields.io/badge/ESP32-C62828?style=for-the-badge&logo=espressif&logoColor=white)
 ![YOLO](https://img.shields.io/badge/YOLO-6F42C1?style=for-the-badge)
 
+---
+
 ## 🎮 Project Select
 
-<p align="center">
-  <code>SOFTWARE DEVELOPMENT · RESEARCH · COMPUTER SCIENCE</code>
-</p>
-
-### 💻 Featured Projects
-
-<table>
-  <tr>
-    <td width="65%" valign="middle">
-      <h3><a href="https://github.com/lucasm-araujo/gestao-iot">🌐 GestãoIoT</a></h3>
-      <p>Sistema de gestão de equipamentos e componentes eletrônicos de Internet das Coisas, desenvolvido originalmente em Django e adaptado para Spring Boot.</p>
-      <sub>SOFTWARE ENGINEERING · IoT</sub>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=python,django,java,spring,mysql&perline=3"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="65%" valign="middle">
-      <h3><a href="https://github.com/lucasm-araujo/clipping_muzambinho">📡 Clipping Muzambinho</a></h3>
-      <p>Automação da coleta, organização e visualização de notícias institucionais no contexto da Assessoria de Comunicação.</p>
-      <sub>ASCOM · AUTOMATION</sub>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=python,sqlite,html,js&perline=3"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="65%" valign="middle">
-      <h3><a href="https://github.com/lucasm-araujo/studyflex">📚 StudyFlex</a></h3>
-      <p>Plataforma educacional para organização dos estudos, flashcards, questões e quizzes.</p>
-      <sub>WEB DEVELOPMENT · EDUCATION</sub>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=python,django,html,css,js&perline=3"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="65%" valign="middle">
-      <h3><a href="https://github.com/lucasm-araujo/casefiles-database">🔎 CaseFiles</a></h3>
-      <p>Banco de dados relacional para gerenciamento de investigações criminais fictícias.</p>
-      <sub>DATABASE · DATA MODELING</sub>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="https://skillicons.dev/icons?i=mysql"/>
-    </td>
-  </tr>
-</table>
-
-### 📂 Explore by Area
+### 🚀 Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 Formação acadêmica</h3>
-      <p>Projetos e atividades práticas desenvolvidos durante a formação técnica e superior.</p>
-      <p>
-        <a href="https://github.com/lucasm-araujo/tecnico-informatica">↳ Técnico em Informática</a><br>
-        <a href="https://github.com/lucasm-araujo/projetos-integradores-tecnico">↳ Projetos Integradores</a><br>
-        <a href="https://github.com/lucasm-araujo/ciencia-da-computacao">↳ Ciência da Computação</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔬 Pesquisa e tecnologia</h3>
-      <p>Pesquisa aplicada, experimentação e desenvolvimento tecnológico.</p>
-      <p>
-        <a href="https://github.com/lucasm-araujo/esp-iot-projetos">↳ IoT &amp; Embedded Systems</a><br>
-        <a href="https://github.com/lucasm-araujo/ia-visao-computacional">↳ AI &amp; Computer Vision</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>📚 Ensino e monitoria</h3>
-      <p>Materiais didáticos, exercícios resolvidos e implementações de algoritmos e estruturas de dados.</p>
-      <a href="https://github.com/lucasm-araujo/monitoria-aed-ii">↳ Monitoria de Algoritmos e Estruturas de Dados II</a>
-    </td>
+
+<h3>📡 Clipping Muzambinho</h3>
+
+Automação da coleta, organização e visualização de notícias institucionais, desenvolvida no contexto do estágio na ASCOM.
+
+<img src="https://skillicons.dev/icons?i=python,sqlite,html,js" height="32"/>
+
+<br><br>
+
+<a href="https://github.com/lucasm-araujo/clipping_muzambinho">
+  <img src="https://img.shields.io/badge/Explorar_projeto-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br>
+
+<img src="https://img.shields.io/github/last-commit/lucasm-araujo/clipping_muzambinho?style=flat-square&label=Atualização&color=168AC2"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📚 StudyFlex</h3>
+
+Plataforma educacional voltada à organização dos estudos, questões, flashcards e quizzes.
+
+<img src="https://skillicons.dev/icons?i=python,django,html,css,js" height="32"/>
+
+<br><br>
+
+<a href="https://github.com/lucasm-araujo/studyflex">
+  <img src="https://img.shields.io/badge/Explorar_projeto-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br>
+
+<img src="https://img.shields.io/github/last-commit/lucasm-araujo/studyflex?style=flat-square&label=Atualização&color=168AC2"/>
+
+</td>
   </tr>
 </table>
 
-### 🏛️ Institutional Development
+### 📂 Repository Explorer
 
-<table>
-  <tr>
-    <td width="75%" valign="middle">
-      <h3>🐄 Sistema de Gestão da Pecuária</h3>
-      <p><strong>Programa Institucional Campus Inteligente — IFSULDEMINAS</strong></p>
-      <p>Desenvolvimento de software aplicado à gestão da pecuária, no contexto de pesquisa e desenvolvimento tecnológico.</p>
-      <p>O sistema foi utilizado institucionalmente e seu código-fonte permanece restrito por questões de segurança e confidencialidade.</p>
-      <a href="https://github.com/lucasm-araujo/gestao-pecuaria">↳ Conhecer projeto</a>
-    </td>
-    <td width="25%" align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Projeto-Institucional-168AC2?style=flat-square"/>
-      <br>
-      <img src="https://img.shields.io/badge/Código-Privado-555555?style=flat-square&logo=github"/>
-    </td>
-  </tr>
-</table>
+<pre>
+lucasm-araujo/
+│
+├── 🎓 Formação acadêmica
+│   ├── <a href="https://github.com/lucasm-araujo/tecnico-informatica">tecnico-informatica</a>
+│   ├── <a href="https://github.com/lucasm-araujo/projetos-integradores-tecnico">projetos-integradores-tecnico</a>
+│   └── <a href="https://github.com/lucasm-araujo/ciencia-da-computacao">ciencia-da-computacao</a>
+│
+├── 💻 Desenvolvimento de software
+│   ├── <a href="https://github.com/lucasm-araujo/studyflex">studyflex</a>
+│   ├── <a href="https://github.com/lucasm-araujo/gestao-iot">gestao-iot</a>
+│   └── <a href="https://github.com/lucasm-araujo/casefiles-database">casefiles-database</a>
+│
+├── 🔬 Pesquisa e desenvolvimento
+│   ├── <a href="https://github.com/lucasm-araujo/esp-iot-projetos">esp-iot-projetos</a>
+│   └── <a href="https://github.com/lucasm-araujo/ia-visao-computacional">ia-visao-computacional</a>
+│
+├── 📚 Ensino e monitoria
+│   └── <a href="https://github.com/lucasm-araujo/monitoria-aed-ii">monitoria-aed-ii</a>
+│
+└── 🏛️ Projetos profissionais e institucionais
+    ├── <a href="https://github.com/lucasm-araujo/clipping_muzambinho">clipping_muzambinho</a>
+    └── <a href="https://github.com/lucasm-araujo/gestao-pecuaria">gestao-pecuaria</a> 🔒
+</pre>
+
+### 💻 Desenvolvimento de software
+
+**[🌐 GestãoIoT](https://github.com/lucasm-araujo/gestao-iot)**
+
+Sistema de gerenciamento de equipamentos e componentes eletrônicos de Internet das Coisas. Reúne a implementação original em Django, desenvolvida no contexto do Campus Inteligente, e sua adaptação em Java com Spring Boot.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+
+**[🔎 CaseFiles](https://github.com/lucasm-araujo/casefiles-database)**
+
+Projeto de modelagem e implementação de um banco de dados relacional para gerenciamento de investigações criminais fictícias.
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### 🏛️ Desenvolvimento institucional
+
+**[🐄 Sistema de Gestão da Pecuária](https://github.com/lucasm-araujo/gestao-pecuaria)**
+
+![Campus Inteligente](https://img.shields.io/badge/Campus_Inteligente-168AC2?style=flat-square)
+![IFSULDEMINAS](https://img.shields.io/badge/IFSULDEMINAS-2F9E41?style=flat-square)
+![Código restrito](https://img.shields.io/badge/Código-Restrito-555555?style=flat-square&logo=github)
+
+Sistema desenvolvido no contexto do Programa Institucional Campus Inteligente, aplicado à gestão da pecuária.
+
+O código-fonte da implementação utilizada institucionalmente permanece privado por questões de segurança e confidencialidade.
 
 <p align="center">
   <a href="https://github.com/lucasm-araujo?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20all%20repositories-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Ver_todos_os_repositórios-168AC2?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
+---
+
 ## 🔬 Pesquisa e desenvolvimento
 
-<details>
-  <summary>📡 PIBIC-EM — Campus Inteligente | 2023–2024</summary>
+### 📡 Internet das Coisas
 
-  <br>
+**PIBIC-EM — Campus Inteligente | 2023–2024**
 
-  Pesquisa aplicada em Internet das Coisas (IoT), envolvendo levantamento bibliográfico, catalogação de componentes eletrônicos e desenvolvimento de materiais instrucionais.
+Pesquisa aplicada em Internet das Coisas (IoT), envolvendo levantamento bibliográfico, catalogação de componentes eletrônicos e desenvolvimento de materiais instrucionais.
 
-</details>
+[Explorar projetos de IoT e sistemas embarcados](https://github.com/lucasm-araujo/esp-iot-projetos)
 
-<details>
-  <summary>💻 Iniciação Científica — Campus Inteligente | 2025–2026</summary>
+### 💻 Desenvolvimento de software
 
-  <br>
+**Iniciação Científica — Campus Inteligente | 2025–2026**
 
-  Desenvolvimento de software e participação em atividades de pesquisa aplicada no Programa Institucional Campus Inteligente do IFSULDEMINAS.
+Desenvolvimento de software e participação em atividades de pesquisa aplicada no Programa Institucional Campus Inteligente do IFSULDEMINAS.
 
-</details>
+### 🧠 Inteligência Artificial e Visão Computacional
 
-<details>
-  <summary>🐄 Visão computacional aplicada à pecuária</summary>
+Pesquisa envolvendo monitoramento de bovinos e identificação automatizada de comportamentos utilizando YOLO.
 
-  <br>
+Trabalho apresentado na modalidade oral na JOSIF 2026.
 
-  Pesquisa envolvendo monitoramento de bovinos e identificação automatizada de comportamentos utilizando YOLO.
+[Explorar projetos de inteligência artificial](https://github.com/lucasm-araujo/ia-visao-computacional)
 
-  Trabalho apresentado na modalidade oral na JOSIF 2026.
-
-</details>
+---
 
 ## 📊 GitHub Stats
 
@@ -234,8 +229,6 @@ interesses:
       width="100%">
   </picture>
 </p>
-
-## 🔥 Contribution Streak
 
 <p align="center">
   <picture>
@@ -266,4 +259,8 @@ interesses:
       src="https://raw.githubusercontent.com/lucasm-araujo/lucasm-araujo/output/snake-light.svg"
       width="100%">
   </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=168AC2&height=100&section=footer"/>
 </p>
